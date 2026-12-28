@@ -1,0 +1,17 @@
+JAGO FACILE PRO : MISE EN LIGNE (une seule fois)
+
+1. Sur github.com : + > New repository, nom « jago-pro », Public, Add README, Create repository.
+2. Add file > Upload files : dépose les 6 fichiers de ce dossier, puis Commit changes.
+3. Settings > Pages > Branch : main, / (root), Save. Attends la coche verte dans Actions.
+
+CRÉER UNE BOUTIQUE POUR UN CLIENT
+1. Connecte-toi avec ton compte administrateur.
+2. « Nouvelle boutique » : nom, patron, identifiant court, durée. Envoie l'accès par WhatsApp.
+3. Après paiement : touche la boutique, change la date de fin, Enregistrer.
+
+CHEZ LE CLIENT
+- Le patron ajoute ses vendeurs dans Réglages > Utilisateurs.
+- La première connexion sur un appareil demande internet. Ensuite, on peut vendre pendant une coupure :
+  l'appareil envoie tout quand internet revient.
+- Reprendre une boutique Jago Facile : Réglages > Sauvegarde, avant la première vente en ligne.
+- Avant de se déconnecter ou de changer d'appareil, attendre « synchronisé » en haut.
